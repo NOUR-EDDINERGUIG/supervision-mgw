@@ -1,0 +1,16 @@
+# Application
+streamlit
+langgraph
+plotly            # graphiques du tableau de bord
+pymupdf           # lecture et aperçu des PDF (page « Documents techniques »)
+
+# Recherche documentaire (RAG)
+langchain-chroma
+langchain-cohere
+langchain-community
+langchain-text-splitters
+pypdf
+
+# Tests et outils
+pytest
+reportlab         # seulement pour regénérer le guide PDF (outils/generer_guide_pdf.py)

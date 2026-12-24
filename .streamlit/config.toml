@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#F26B1D"
+backgroundColor = "#F4F5F7"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2937"
+borderColor = "#E5E7EB"
+baseRadius = "8px"
+codeFont = "JetBrains Mono"
+
+[theme.sidebar]
+backgroundColor = "#12172B"
+secondaryBackgroundColor = "#1B2240"
+textColor = "#C5D1E3"
+primaryColor = "#F26B1D"
+borderColor = "#262F52"
+
+[client]
+toolbarMode = "minimal"

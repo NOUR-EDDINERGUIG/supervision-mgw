@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 44" width="230" height="44" role="img" aria-label="Supervision MGW">
+  <g fill="#5CC6D3">
+    <rect x="2" y="26" width="6" height="12" rx="1.5"/>
+    <rect x="12" y="19" width="6" height="19" rx="1.5"/>
+    <rect x="22" y="11" width="6" height="27" rx="1.5"/>
+    <rect x="32" y="4" width="6" height="34" rx="1.5" opacity=".55"/>
+  </g>
+  <text x="50" y="26" font-family="Instrument Sans, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" letter-spacing="-0.3">Supervision MGW</text>
+  <text x="50" y="40" font-family="Instrument Sans, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#8FB1B9">Diagnostic multi-agents</text>
+</svg>

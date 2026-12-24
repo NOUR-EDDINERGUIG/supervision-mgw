@@ -1,0 +1,24 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Données et documents (confidentiels)
+data/*
+!data/.gitkeep
+docs/*
+!docs/.gitkeep
+store_rag/
+*.pdf
+*.db
+*.log
+
+# Image de fond (image de banque avec filigrane)
+assets/Picture1.png
+assets/assets/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.bak
