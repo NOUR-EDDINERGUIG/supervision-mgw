@@ -71,6 +71,3 @@ Au premier lancement, l'application demande de créer le compte administrateur.
 
 En ligne de commande : `python main.py chemin/vers/log.txt --agents`
 
-## Limites et confidentialité
-- L'anonymisation ne masque pas tout (par exemple les noms de nœuds).
-- Des extraits du log et des documents sont envoyés à des services externes (Gemini, Groq, Cohere). Utilisez uniquement des données que vous avez le droit de leur transmettre.
